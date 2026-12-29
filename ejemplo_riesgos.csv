@@ -1,0 +1,5 @@
+Codigo,Proceso,Riesgo,Probabilidad,Impacto,Control_Existente,Responsable
+RSK-09,Comercio Exterior,Retraso en liberación aduanera por errores en partida arancelaria,4,4,Revisión previa con agente aduanal antes del embarque,Coordinador Importaciones
+RSK-10,Tesorería,Exposición cambiaria en pagos a proveedores internacionales,3,5,Cobertura natural y compras anticipadas de divisas,Gerente Financiero
+RSK-11,Seguridad Industrial,Incidente operativo por falta de equipo de protección,2,5,Inspecciones diarias de seguridad al inicio de turno,Supervisor Seguridad
+RSK-12,Facturación,Emisión tardía de notas de crédito a clientes,3,2,Flujo de aprobación digital con SLA de 48 horas,Jefe Facturación
